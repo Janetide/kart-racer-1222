@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Storm Surge GP — Drift the Flood</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #14101c; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { width: 1280px; height: 800px; display: block; background: #2a1740; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<script type="module">
+  import { runGame } from './src/main.js';
+  runGame(document.getElementById('game'));
+</script>
+</body>
+</html>
